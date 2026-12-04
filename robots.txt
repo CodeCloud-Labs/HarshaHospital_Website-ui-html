@@ -1,0 +1,5 @@
+# Preview: every page has noindex. Run  python3 tools/go-live.py  to go live.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.harshahospitallko.com/sitemap.xml
